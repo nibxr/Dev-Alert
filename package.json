@@ -1,0 +1,16 @@
+{
+  "name": "devalert-email-monitor",
+  "version": "1.0.0",
+  "description": "Lightweight email monitoring system for SaaS service alerts",
+  "main": "api/check-emails.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node test-local.js"
+  },
+  "dependencies": {
+    "googleapis": "^128.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
